@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHIFERAW KUMBI - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      .banner-image {
+        width: 100%;
+        height: 400px;
+        background-image: url("asset/coopcbc.jpg");
+        background-size: cover;
+        background-position: center bottom;
+       
+
+        /* The clip-path now defines the *visible* area */
+        clip-path: polygon(
+          0% 10%,
+         100% 10%,
+         100% 95%,
+          0% 95%,
+          0% 10% 
+        );
+      }
+      banner-text {
+        color: #6a1a4b;
+        font-weight: bold;
+        z-index: 1000;
+      }
+
+ :root {
+        /* General Colors */
+        --color-gray-text: #4b5563;
+        --color-gray-light: #f3f4f6;
+        --color-border: #e5e7eb;
+
+        /* YESHIBIR Colors */
+        --yeshibir-accent: #c9377c;
+        --yeshibir-button: #5a388c;
+        --yeshibir-c1: #1e90ff; 
+        --yeshibir-c2: #171717; 
+        --yeshibir-c3: #d3d3d3; 
+        --yeshibir-c4: #333333; 
+        --yeshibir-c5: #191970; 
+
+        /* HAYIMANOT Colors */
+        --hayimanot-accent: #9f2f4e;
+        --hayimanot-button: #5a1e31;
+        --hayimanot-c1: #9f2f4e; 
+        --hayimanot-c2: #4a4349; 
+        --hayimanot-c3: #ebebeb; 
+        --hayimanot-c4: #2d2d2d; 
+        --hayimanot-c5: #1b243b; 
+
+        /* KIYA Colors (Red/Maroon/Muted) */
+        --kiya-accent: #d62828;
+        --kiya-button: #9b2222;
+        --kiya-c1: #d62828; 
+        --kiya-c2: #9b2222; 
+        --kiya-c3: #e9f5db; 
+        --kiya-c4: #333333; 
+        --kiya-c5: #b1a99e; 
+
+        /* ETHIOFUSION Colors (Blue/Green/Orange) */
+        --ethiofusion-accent: #187700; 
+        --ethiofusion-button: #4c6a92; 
+        --ethiofusion-c1: #187700; 
+        --ethiofusion-c2: #4c6a92; 
+        --ethiofusion-c3: #ff8c00; 
+        --ethiofusion-c4: #008000; 
+        --ethiofusion-c5: #004f6e; 
+      }
+
+      body{
+        font-family: "Inter", sans-serif;
+        background-color: #f0f0f5;
+     
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh; 
+        margin: 0;
+      }
+
+      /* 0. Page Header */
+      .page-header {
+        text-align: center;
+        margin-bottom: 2rem;
+        padding: 1rem 0;
+        width: 100%;
+        max-width: 80rem;
+      }
+
+      .page-header h1 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: #333;
+        margin-bottom: 0.5rem;
+      }
+
+      .page-header p {
+        font-size: 1.25rem;
+        color: #666;
+        margin: 0;
+      }
+
+      /* 2. Main Card Container */
+      .main-card {
+        max-width: 80rem; 
+        width: 100%;
+        background-color: white;
+        border-radius: 1rem; 
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        overflow: hidden;
+        margin: 2rem 0; 
+      }
+
+      /* 3. Content Area */
+      .content-area {
+        padding: 1.5rem; 
+      }
+
+      /* 4. Responsive Layout (Desktop/Large Screens) */
+      
+
+      @media (min-width: 1024px) {
+        /* lg: */
+        .content-area {
+          display: grid;
+          grid-template-columns: repeat(12, 1fr);
+          gap: 2rem; 
+          padding: 2.5rem; 
+        }
+        .left-col {
+          grid-column: span 7 / span 7; 
+          padding-right: 2rem; 
+        }
+        .right-col {
+          grid-column: span 5 / span 5;
+          margin-top: 0; 
+        }
+      }
+
+      /* 5. Typography and Spacing */
+      .left-col > * {
+        margin-top: 1.25rem; 
+      }
+      .left-col > :first-child {
+        margin-top: 0;
+      }
+
+      h1 {
+        font-size: 1.875rem; 
+        font-weight: 800; 
+        line-height: 1.25; 
+      }
+
+      @media (min-width: 640px) {
+        /* sm: */
+        h1 {
+          font-size: 2.25rem; 
+        }
+      }
+
+      p,
+      ul {
+        font-size: 0.875rem; 
+        color: var(--color-gray-text);
+        line-height: 1.625; 
+      }
+      @media (min-width: 640px) {
+      
+        p,
+        ul {
+          font-size: 1rem; 
+        }
+      }
+
+      h2 {
+        font-size: 1.25rem; 
+        font-weight: 700; 
+        padding-top: 1rem; 
+      }
+      @media (min-width: 640px) {
+      
+        h2 {
+          font-size: 1.5rem; 
+        }
+      }
+
+      ul {
+        list-style-type: disc;
+        padding-left: 1.25rem; 
+      }
+      ul li {
+        margin-bottom: 0.25rem; 
+      }
+
+      .key-skills {
+        font-weight: 700; 
+        padding-top: 1rem; 
+      }
+      .key-skills span {
+        font-weight: 400; 
+      }
+
+      /* 5a. YESHIBIR Specific Styles */
+      .yeshibir h1,
+      .yeshibir h2 {
+        color: #6a1a4b; 
+      }
+      .yeshibir .view-detail-btn {
+        background-color: #6a1a4b; ;
+      }
+
+      /* 5b. HAYIMANOT Specific Styles */
+      .hayimanot h1,
+      .hayimanot h2 {
+        color:  #6a1a4b; 
+      }
+      .hayimanot .view-detail-btn {
+        background-color:  #6a1a4b; 
+      }
+
+      /* 5c. KIYA Specific Styles */
+      .kiya h1,
+      .kiya h2 {
+        color:  #6a1a4b; 
+      }
+      .kiya .view-detail-btn {
+        background-color:  #6a1a4b; 
+      }
+
+      /* 5d. ETHIOFUSION Specific Styles */
+      .ethiofusion h1,
+      .ethiofusion h2 {
+        color: #6a1a4b;
+      }
+      .ethiofusion .view-detail-btn {
+        background-color: #6a1a4b;
+      }
+
+      /* 6. Button Styling (Generic) */
+      .view-detail-btn {
+        color: white;
+        font-weight: 600; 
+        padding: 0.75rem 2rem; 
+        border-radius: 0.5rem; 
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+          0 2px 4px -2px rgba(0, 0, 0, 0.1); 
+        margin-top: 1.5rem; 
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+      .view-detail-btn:hover {
+        opacity: 0.9;
+      }
+
+      /* 7. Placeholder Styling */
+      .mockups-placeholder {
+        margin-top: 2rem; 
+        height: 50rem; 
+        background-color: var(--color-gray-light);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border-radius: 0.5rem; 
+        border: 1px solid var(--color-border);
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: #9ca3af; 
+        text-align: center;
+        overflow: hidden;
+        padding: 1rem;
+      }
+
+      /* 8. Footer/Color Swatches */
+      .color-swatches {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        height: 5rem; 
+        color: white;
+        font-weight: 500;
+        font-size: 0.75rem; 
+      }
+      .color-swatch-item {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .color-swatch-item span:last-child {
+        opacity: 0.7;
+      }
+
+      /* Responsive font size for footer */
+      @media (min-width: 640px) {
+        /* sm: */
+        .color-swatches {
+          font-size: 0.875rem; 
+        }
+        /* Swatch 3 text color adjustment for light backgrounds */
+        .swatch-3-light-text span {
+          color: #1f2937; 
+        }
+      }
+
+      /* YESHIBIR Swatch Colors */
+      .yeshibir .swatch-1 {
+        background-color: var(--yeshibir-c1);
+      }
+      .yeshibir .swatch-2 {
+        background-color: var(--yeshibir-c2);
+      }
+      .yeshibir .swatch-3 {
+        background-color: var(--yeshibir-c3);
+      }
+      .yeshibir .swatch-4 {
+        background-color: var(--yeshibir-c4);
+      }
+      .yeshibir .swatch-5 {
+        background-color: var(--yeshibir-c5);
+      }
+
+      /* HAYIMANOT Swatch Colors */
+      .hayimanot .swatch-1 {
+        background-color: var(--hayimanot-c1);
+      }
+      .hayimanot .swatch-2 {
+        background-color: var(--hayimanot-c2);
+      }
+      .hayimanot .swatch-3 {
+        background-color: var(--hayimanot-c3);
+      }
+      .hayimanot .swatch-4 {
+        background-color: var(--hayimanot-c4);
+      }
+      .hayimanot .swatch-5 {
+        background-color: var(--hayimanot-c5);
+      }
+
+      /* KIYA Swatch Colors */
+      .kiya .swatch-1 {
+        background-color: var(--kiya-c1);
+      }
+      .kiya .swatch-2 {
+        background-color: var(--kiya-c2);
+      }
+      .kiya .swatch-3 {
+        background-color: var(--kiya-c3);
+      }
+      .kiya .swatch-4 {
+        background-color: var(--kiya-c4);
+      }
+      .kiya .swatch-5 {
+        background-color: var(--kiya-c5);
+      }
+
+      /* ETHIOFUSION Swatch Colors */
+      .ethiofusion .swatch-1 {
+        background-color: var(--ethiofusion-c1);
+      }
+      .ethiofusion .swatch-2 {
+        background-color: var(--ethiofusion-c2);
+      }
+      .ethiofusion .swatch-3 {
+        background-color: var(--ethiofusion-c3);
+      }
+      .ethiofusion .swatch-4 {
+        background-color: var(--ethiofusion-c4);
+      }
+      .ethiofusion .swatch-5 {
+        background-color: var(--ethiofusion-c5);
+      }
+
+
+    </style>
+  </head>
+  <body>
+    
+    <!-- NAVIGATION BAR -->
+    
+   <header class="navbar">
+    <div class="logo-container">
+        <img src="asset/shifee.png" class="logo-img" alt="Shiferaw Kombi Logo" />
+        <p class="logo">SHIFERAW KUMBI</p>
+    </div>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    
+    <label for="menu-toggle" class="menu-icon">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </label>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About ME .html">About Me</a></li>
+            <li><a href="portifolios.html">Portifolio</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="Contact.html">Contacts</a></li>
+        </ul>
+    </nav>
+</header>
+
+   
+    <!-- PAGE 4-9: PORTFOLIO/PROJECTS SECTION (PAGINATED) -->
+    <div class="banner-image">
+      <p class="banner-text">PROJECTS</p>
+    </div>
+
+    <section id="portfolio" class="portfolio-section">
+      <div class="section-header">
+        <h2 class="section-title">PROJECTS</h2>
+        <p class="section-tagline">
+          My contribution to high-impact developments.
+        </p>
+      </div>
+
+      <div class="portfolio-pages-container">
+        <div class="project-item">
+          <div class="project-image-placeholder">
+            <p>Coopbank Business City (G+65 Tower)</p>
+          </div>
+          <div class="project-details">
+            <h3>Project 1: Coopbank Business City (CBC)</h3>
+            <p class="client">Client: Cooperative Bank of Oromia</p>
+            <div class="project-specs">
+              <h4>Typology:</h4>
+              <p>G+65 Office Tower + G+25 Hotel + G+3 Mall, Four Basements</p>
+              <h4>Role Highlight:</h4>
+              <ul>
+                <li>Project Manager; Led negotiation and contract preparation     
+under FIDIC White Book15; Prepared tender proposals and 
+managed bid evaluation.</li>
+              </ul>
+            </div>
+            <a href="#" class="btn btn-project-view">View Case Study</a>
+          </div>
+        </div>
+
+        <div class="project-item project-reverse">
+          <div class="project-details">
+            <h3>Project 2: Financial District Tower (FDT)</h3>
+            <p class="client">Client: Cooperative Bank of Oromia</p>
+            <div class="project-specs">
+              <h4>Typology:</h4>
+              <p>5B + G + 40FL + UFLS (Usage Floors)</p>
+              <h4>Role Highlight:</h4>
+              <ul>
+                <li>Project Manager; Oversaw concept design, detailed design, and 
+tender management; Coordinated multidisciplinary teams.</li>
+              </ul>
+            </div>
+            <a href="#" class="btn btn-project-view">View Case Study</a>
+          </div>
+          <div class="project-image-placeholder">
+            <p>Financial District Tower (40FL)</p>
+          </div>
+        </div>
+
+        <div class="project-item project-reverse">
+          <div class="project-details">
+            <h3>Project 3: Transitional 
+Head Office</h3>
+            <p class="client">Client: Cooperative Bank of Oromia</p>
+            <div class="project-specs">
+              <h4>Typology:</h4>
+              <p>3B+SB+G+15</p>
+              <h4>Role Highlight:</h4>
+              <ul>
+                <li>Routine Supervision & Monitoring; Submitted formal monthly monitoring 
+reports to bank management; Managed site visits and safety adherence.n.</li>
+              </ul>
+            </div>
+            <a href="#" class="btn btn-project-view">View Case Study</a>
+          </div>
+          <div class="project-image-placeholder">
+            <p>Transitional 
+Head Office</p>
+          </div>
+        </div>
+        <div class="project-item project-reverse">
+          <div class="project-details">
+            <h3>Project 4: Adama Mixed 
+use Building</h3>
+            <p class="client">Client: Cooperative Bank of Oromia</p>
+            <div class="project-specs">
+              <h4>Typology:</h4>
+              <p>3B+G+13+ T</p>
+              <h4>Role Highlight:</h4>
+              <ul>
+                <li>Supervised daily site activities, ensured safety compliance, tracked 
+progress, led coordination meetings, maintained documentation, pre
+pared reports, and reported issues for effective project decisions.</li>
+              </ul>
+            </div>
+            <a href="#" class="btn btn-project-view">View Case Study</a>
+          </div>
+          <div class="project-image-placeholder">
+            <p>3B+G+13+ T</p>
+          </div>
+        </div>
+        <div class="project-item project-reverse">
+          <div class="project-details">
+            <h3>Project 5: Shashemene 
+Office Building</h3>
+            <p class="client">Client: Cooperative Bank of Oromia</p>
+            <div class="project-specs">
+              <h4>Typology:</h4>
+              <p>B+G+M+4</p>
+              <h4>Role Highlight:</h4>
+              <ul>
+                <li>Developed TORs and RFPs, evaluated bids, led contract negotiations, 
+reviewed designs, and finalized consultant and contractor agreements.</li>
+              </ul>
+            </div>
+            <a href="#" class="btn btn-project-view">View Case Study</a>
+          </div>
+          <div class="project-image-placeholder">
+            <p>Shashemene 
+Office Building</p>
+          </div>
+        </div>
+
+        <div class="project-item">
+          <div class="project-image-placeholder">
+            <p>Harar Mixed 
+Use Building</p>
+          </div>
+          <div class="project-details">
+            <h3>Project 6: Harar Mixed 
+Use Building</h3>
+            <p class="client">Client: Cooperative Bank of Oromia</p>
+            <div class="project-specs">
+              <h4>Typology:</h4>
+              <p>3B + G + 13 + T</p>
+              <h4>Role Highlight:</h4>
+              <ul>
+                <li>Managed design reviews, prepared tender documents, evaluated bids, ne
+gotiated contracts, supervised construction, coordinated teams, monitored 
+schedule, quality, and safety, and reported progress to stakeholders</li>
+                
+              </ul>
+            </div>
+            <a href="#" class="btn btn-project-view">View Case Study</a>
+          </div>
+        </div>
+
+        <div class="project-item project-reverse">
+          <div class="project-details">
+            <h3>Project 7: Sululta Coop
+bank Academy</h3>
+            <p class="client">Client: Cooperative Bank of Oromia</p>
+            <div class="project-specs">
+              <h4>Typology:</h4>
+              <p>Mixed-Use Educational/Cultural Campus</p>
+              <h4>Role Highlight:</h4>
+              <ul>
+                <li>I analyzed the masterplan for efficiency, compliance, and complex con
+structability, then managed all design revisions and team coordination to 
+finalize deliverables</li>
+                
+              </ul>
+            </div>
+            <a href="#" class="btn btn-project-view">View Case Study</a>
+          </div>
+          <div class="project-image-placeholder">
+            <p>Sululta Coop
+bank Academy</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Main Page Header -->
+   
+
+    <div class="section-header"></div>
+
+      <h1 class="section-title">LOGO & BRANDING DESIGN</h1>
+      <p class="section-tagline">
+        Creating distinctive and professional corporate identities.
+      </p>
+    </div>
+
+    <!-- YESHIBIR ENGINEERING SOLUTION Card -->
+    <div class="main-card yeshibir">
+      <!-- Content Area: Text (Left) and Visuals (Right) -->
+      <div class="content-area">
+        <!-- Left Column: Text Content -->
+        <div class="left-col">
+          <h1>YESHIBIR ENGINEERING SOLUTION:</h1>
+
+          <p>
+            I developed the complete logo and brand identity for YESHIBIR
+            ENGINEERING SOLUTION, an engineering consultancy focused on
+            innovation, reliability, and precision. The goal was to create a
+            modern, professional, and versatile brand system that reflects the
+            firm's mission and supports long-term growth.
+          </p>
+
+          <p>
+            After understanding the company's vision and target market, I
+            crafted a creative direction that communicates trust, technical
+            expertise, and forward-thinking innovation. Using Adobe Illustrator,
+            I explored multiple logo concepts inspired by engineering precision
+            and structural stability, then refined the final design through
+            client feedback. The result is a clean, scalable, and impactful logo
+            suitable for all digital and print applications.
+          </p>
+
+          <h2>The final branding package included:</h2>
+
+          <ul>
+            <li>Primary, secondary, and icon logo variations</li>
+            <li>Defined typography for headers and body text</li>
+            <li>Color palette (CMYK/RGB/HEX)</li>
+            <li>Comprehensive brand guidelines</li>
+            <li>
+              Real-world mockups (business cards, signage, letterheads, social
+              media templates)
+            </li>
+            <li>Deliverables in AI, PSD, PNG, JPG, PDF, and SVG formats</li>
+          </ul>
+
+          <p>
+            This branding system enhances the company's professional image and
+            strengthens its presence in the engineering consultancy market.
+          </p>
+
+          <p class="key-skills">
+            Key Skills:
+            <span
+              >Creative direction, logo design, Adobe Illustrator/Photoshop,
+              typography, color theory, branding systems, mockup creation.</span
+            >
+          </p>
+
+          <!-- "View More Detail" Button -->
+          <button class="view-detail-btn">View More Detail</button>
+        </div>
+
+        <!-- Right Column: Visual Mockups (Placeholder) -->
+        <div class="right-col">
+          <!-- Single large placeholder for the visual collage -->
+          <div class="mockups-placeholder">
+            <img
+              src="asset/c2.jpg"
+              alt="YESHIBIR Engineering Solution Mockups"
+              style="max-width: 100%; max-height: 100%"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer: Color Swatches -->
+      <div class="color-swatches">
+        <div class="color-swatch-item swatch-1">
+          <span>YESHIBIR</span>
+          <span>Cyan Blue</span>
+        </div>
+        <div class="color-swatch-item swatch-2">
+          <span>YESHIBIR</span>
+          <span>Pure Black</span>
+        </div>
+        <div class="color-swatch-item swatch-3 swatch-3-light-text">
+          <span>YESHIBIR</span>
+          <span>Cool Silver</span>
+        </div>
+        <div class="color-swatch-item swatch-4">
+          <span>YESHIBIR</span>
+          <span>Dark Gray</span>
+        </div>
+        <div class="color-swatch-item swatch-5">
+          <span>YESHIBIR</span>
+          <span>Deep Blue</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HAYIMANOT REALITY Card -->
+    <div class="main-card hayimanot">
+      <!-- Content Area: Text (Left) and Visuals (Right) -->
+      <div class="content-area">
+        <!-- Left Column: Text Content -->
+        <div class="left-col">
+          <h1>HAYIMANOT REALITY:</h1>
+
+          <p>
+            I created the complete logo and brand identity for HAYIMANOT REALTY,
+            focusing on delivering a modern, professional, and trustworthy image
+            for the real estate market. The project covered concept development,
+            logo design, color systems, typography, and full brand guidelines.
+          </p>
+
+          <p>
+            After understanding the company's goals and audience, I developed a
+            visual direction that reflects stability, comfort, and elegance.
+            Using Adobe Illustrator, I explored multiple logo concepts and
+            refined the selected design into a clean, scalable, and versatile
+            identity suitable for both digital and print.
+          </p>
+
+          <h2>The final branding package included:</h2>
+
+          <ul>
+            <li>Primary, secondary, and icon logo variations</li>
+            <li>Defined color palette (CMYK/RGB/HEX)</li>
+            <li>Typography hierarchy</li>
+            <li>Brand guideline document</li>
+            <li>
+              Real-world mockups (business cards, signage, social media, etc.)
+            </li>
+            <li>All deliverables in AI, PSD, PNG, JPG, PDF, and SVG format</li>
+          </ul>
+
+          <p>
+            This branding solution strengthened the company's presence and
+            ensured consistency across all platforms.
+          </p>
+
+          <p class="key-skills">
+            Key Skills:
+            <span
+              >Creative direction, logo design, Adobe Illustrator/Photoshop,
+              typography, color theory, branding systems, mockup creation.</span
+            >
+          </p>
+
+          <!-- "View More Detail" Button -->
+          <button class="view-detail-btn">View More Detail</button>
+        </div>
+
+        <!-- Right Column: Visual Mockups (Placeholder) -->
+        <div class="right-col">
+          <!-- Single large placeholder for the visual collage -->
+          <div class="mockups-placeholder">
+            <img
+              src="asset/hay.jpg"
+              alt="HAYIMANOT REALTY Mockups"
+              style="max-width: 100%; max-height: 100%"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer: Color Swatches -->
+      <div class="color-swatches">
+        <div class="color-swatch-item swatch-1">
+          <span>HAYIMANOT</span>
+          <span>Maroon Red</span>
+        </div>
+        <div class="color-swatch-item swatch-2">
+          <span>HAYIMANOT</span>
+          <span>Dark Grey</span>
+        </div>
+        <div class="color-swatch-item swatch-3 swatch-3-light-text">
+          <span>HAYIMANOT</span>
+          <span>Light Silver</span>
+        </div>
+        <div class="color-swatch-item swatch-4">
+          <span>HAYIMANOT</span>
+          <span>Deep Black</span>
+        </div>
+        <div class="color-swatch-item swatch-5">
+          <span>HAYIMANOT</span>
+          <span>Deep Navy</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- KIYA ANIMAL FATTENING Card -->
+    <div class="main-card kiya">
+      <!-- Content Area: Text (Left) and Visuals (Right) -->
+      <div class="content-area">
+        <!-- Left Column: Text Content -->
+        <div class="left-col">
+          <h1>KIYA ANIMAL FATTENING:</h1>
+
+          <p>
+            I created the complete logo and brand identity for KIYA ANIMAL
+            FATTENING, a livestock fattening company, focused on innovation,
+            quality breeding, and a trustworthy visual identity that clearly
+            reflects the company's focus on quality animal production.
+          </p>
+
+          <p>
+            After understanding the client's vision and target market, I
+            developed a creative direction that communicates nature and strength
+            with a clean, contemporary look. I explored multiple concepts and
+            finalized a mark that combines the letter K with a bull/horse
+            silhouette, resulting in a bold, memorable, and highly scalable
+            logo.
+          </p>
+
+          <h2>The final branding package included:</h2>
+
+          <ul>
+            <li>Primary, secondary, and icon-only logo versions</li>
+            <li>Color variations for light and dark backgrounds</li>
+            <li>Defined typography styles</li>
+            <li>Complete color specifications (CMYK/RGB/HEX)</li>
+            <li>Brand guidelines for consistent usage</li>
+            <li>
+              Real-world mockups (vehicle branding, business cards, signage,
+              social media, etc.)
+            </li>
+            <li>Deliverables in AI, PSD, PNG, JPG, PDF, and SVG formats</li>
+          </ul>
+
+          <p>
+            This identity positioned KIYA ANIMAL FATTENING with a professional,
+            distinctive, and marketable visual image that ensures recognition
+            and future growth.
+          </p>
+
+          <p class="key-skills">
+            Key Skills:
+            <span
+              >Creative direction, logo design, Adobe Illustrator, color theory,
+              typography, brand system development, mockup presentation.</span
+            >
+          </p>
+
+          <!-- "View More Detail" Button -->
+          <button class="view-detail-btn">View More Detail</button>
+        </div>
+
+        <!-- Right Column: Visual Mockups (Placeholder) -->
+        <div class="right-col">
+          <!-- Single large placeholder for the visual collage -->
+          <div class="mockups-placeholder">
+            <img
+              src="asset/kiya.png"
+              alt="KIYA ANIMAL FATTENING Mockups"
+              style="max-width: 100%; max-height: 100%"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer: Color Swatches -->
+      <div class="color-swatches">
+        <div class="color-swatch-item swatch-1">
+          <span>KIYA</span>
+          <span>Red</span>
+        </div>
+        <div class="color-swatch-item swatch-2">
+          <span>KIYA</span>
+          <span>Dark Red</span>
+        </div>
+        <div class="color-swatch-item swatch-3 swatch-3-light-text">
+          <span>KIYA</span>
+          <span>Light Green/Gray</span>
+        </div>
+        <div class="color-swatch-item swatch-4">
+          <span>KIYA</span>
+          <span>Dark Gray</span>
+        </div>
+        <div class="color-swatch-item swatch-5">
+          <span>KIYA</span>
+          <span>Taupe/Brown</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ETHIOFUSION BANK Card -->
+    <div class="main-card ethiofusion">
+      <!-- Content Area: Text (Left) and Visuals (Right) -->
+      <div class="content-area">
+        <!-- Left Column: Text Content -->
+        <div class="left-col">
+          <h1>EthioFusion Bank:</h1>
+
+          <p>
+            I developed the full logo and corporate identity for EthioFusion
+            Bank, a brand built on the idea of merging tradition with modern
+            financial innovation. The goal was to create a strong, trustworthy,
+            and future-ready identity for the bank's evolving banking sector.
+          </p>
+
+          <p>
+            The logo symbolizes fusion, unity, and continuous growth. Interwoven
+            shapes represent partnership and the merging of strengths. The
+            design is bold and stylized, communicating energy, profession, and
+            momentum. The circular flow reflects wealth circulation, progress,
+            and stability.
+          </p>
+
+          <p>
+            **Color Meaning:** Blue - trust, reliability, professionalism. Green
+            - growth, prosperity, economic vitality. Orange - innovation,
+            energy, customer-friendliness.
+          </p>
+
+          <h2>The final branding package included:</h2>
+
+          <ul>
+            <li>Full logo system (primary, secondary, monochrome, reversed)</li>
+            <li>Defined typography for all daring, and corporate voice</li>
+            <li>Complete color palette (CMYK/RGB/HEX)</li>
+            <li>Pattern graphics derived from the logo</li>
+            <li>Real-world mockups (T-shirts, signage, digital icon, etc.)</li>
+          </ul>
+
+          <p>
+            The final identity is bold, modern, and highly versatile —
+            positioning EthioFusion Bank as a secure, innovative, and nationally
+            competitive financial institution ready for future growth.
+          </p>
+
+          <p class="key-skills">
+            Key Skills:
+            <span
+              >Creative direction, logo design, Adobe Illustrator/Photoshop,
+              color theory, typography, branding systems, mockup
+              presentation.</span
+            >
+          </p>
+
+          <!-- "View More Detail" Button -->
+          <button class="view-detail-btn">View More Detail</button>
+        </div>
+
+        <!-- Right Column: Visual Mockups (Placeholder) -->
+        <div class="right-col">
+          <!-- Single large placeholder for the visual collage -->
+          <div class="mockups-placeholder">
+            <img
+              src="asset/ethio.png"
+              alt="ETHIOFUSION BANK Mockups"
+              style="max-width: 100%; max-height: 100%"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer: Color Swatches -->
+      <div class="color-swatches">
+        <div class="color-swatch-item swatch-1">
+          <span>ETHIOFUSION</span>
+          <span>Dark Green</span>
+        </div>
+        <div class="color-swatch-item swatch-2">
+          <span>ETHIOFUSION</span>
+          <span>Blue/Gray</span>
+        </div>
+        <div class="color-swatch-item swatch-3 swatch-3-light-text">
+          <span>ETHIOFUSION</span>
+          <span>Orange/Amber</span>
+        </div>
+        <div class="color-swatch-item swatch-4">
+          <span>ETHIOFUSION</span>
+          <span>Green</span>
+        </div>
+        <div class="color-swatch-item swatch-5">
+          <span>ETHIOFUSION</span>
+          <span>Deep Teal</span>
+        </div>
+      </div>
+    </div>
+ 
+
+
+
+    <!-- FOOTER -->
+   
+   <footer id="contacts">
+    <div class="footer-container">
+        <div class="social-links">
+            <a
+                href="https://www.facebook.com/share/1ByQGfmRnu/"
+                target="_blank"
+                rel="noopener noreferrer" 
+                aria-label="Facebook Profile"
+            >
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a 
+                href="https://t.me/shifekd" 
+                target="_blank"
+                rel="noopener noreferrer" 
+                aria-label="Telegram Channel"
+            >
+                <i class="fab fa-telegram-plane"></i>
+            </a>
+
+            <a
+                href="https://www.linkedin.com/in/shiferaw-kumbi-55a90b331/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn Profile"
+            >
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+
+            <a 
+                href="https://www.instagram.com/kiyukumbi" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Instagram Profile"
+            >
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="mailto:shimar2004@gmail.com" aria-label="Send Email to Shiferaw">
+                <i class="fas fa-envelope"></i>
+            </a>
+
+            <a href="tel:+251972965666" aria-label="Call Shiferaw Kumbie">
+                <i class="fas fa-phone"></i>
+            </a>
+
+            <a 
+                href="https://www.tiktok.com/@kiyumarkumbi" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="TikTok Profile"
+            >
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+        
+        <p style="color: #161515; margin: 1rem 0 0; font-size: 0.9rem">
+            &copy; 2025 **SHIFERAW KUMBI**. All rights reserved.
+        </p>
+    </div>
+</footer>
+  </body>
+</html>

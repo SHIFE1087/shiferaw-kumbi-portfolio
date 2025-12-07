@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHIFERAW KUMBI - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --color-primary-dark: #5a1e31;
+        --color-accent-light: #9f2f4e;
+        --color-shadow: rgba(0, 0, 0, 0.1);
+        --color-text-placeholder: #9ca3af;
+        --color-text-dark: #374151;
+        --color-white: #ffffff;
+        --color-border-light: #e5e7eb;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: var(--color-white);
+        overflow: hidden;
+      }
+
+      /* Container for the entire section and the curved background */
+      .contact-container {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+      }
+
+      /* Large curved shape on the left */
+      .contact-container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 70%;
+        height: 100%;
+        background-color: #6a1a4b;
+
+        z-index: 0;
+
+        display: none;
+      }
+
+      @media (min-width: 768px) {
+        .contact-container::before {
+          display: block;
+
+          width: 65%;
+          border-bottom-right-radius: 90%;
+          border-top-right-radius: 10%;
+        }
+      }
+
+      /* Form Card Styling */
+      .form-card {
+        position: relative;
+        z-index: 10;
+        background-color: var(--color-white);
+        padding: 2.5rem 2rem;
+        border-radius: 1.5rem;
+        max-width: 400px;
+        width: 100%;
+
+        box-shadow: 0 10px 15px -3px var(--color-shadow),
+          0 4px 6px -4px var(--color-shadow);
+
+        border: 2px solid var(--color-accent-light);
+        transition: transform 0.3s ease;
+      }
+
+      .input-row {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+      .input-row .input-group {
+        flex-grow: 1;
+      }
+      .input-group {
+        margin-bottom: 1rem;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      textarea {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        border: 1px solid var(--color-border-light);
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        color: var(--color-text-dark);
+        outline: none;
+        transition: border-color 0.2s, box-shadow 0.2s;
+        box-sizing: border-box;
+      }
+
+      input[type="text"]:focus,
+      input[type="email"]:focus,
+      textarea:focus {
+        border-color: var(--color-accent-light);
+        box-shadow: 0 0 0 3px rgba(159, 47, 78, 0.1);
+      }
+
+      input::placeholder,
+      textarea::placeholder {
+        color: var(--color-text-placeholder);
+        font-size: 0.875rem;
+      }
+
+      textarea {
+        height: 8rem;
+        resize: none;
+      }
+
+      /* Submit Button */
+      .submit-btn {
+        display: block;
+        width: 100%;
+        padding: 0.75rem;
+        margin-top: 1.5rem;
+        background-color: var(--color-primary-dark);
+        color: var(--color-white);
+        font-size: 1.125rem;
+        font-weight: 600;
+        border: none;
+        border-radius: 0.75rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.1s ease;
+        box-shadow: 0 4px 6px -1px var(--color-shadow);
+      }
+
+      .submit-btn:hover {
+        background-color: #6a1a4b;
+      }
+
+      .submit-btn:active {
+        transform: scale(0.98);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+      <div class="logo-container">
+        <img
+          src="asset/shifee.png"
+          class="logo-img"
+          alt="Shiferaw Kombi Logo"
+        />
+        <p class="logo">SHIFERAW KUMBI</p>
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+      <label for="menu-toggle" class="menu-icon">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </label>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="About ME .html">About Me</a></li>
+          <li><a href="portifolios.html">Portifolio</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="Contact.html">Contacts</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="contact-container">
+      <!-- The form card is positioned centrally over the background -->
+      <div class="form-card">
+        <form action="#" method="POST">
+          <!-- Row 1: First Name & Second Name -->
+          <div class="input-row">
+            <div class="input-group">
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="First Name"
+                required
+              />
+            </div>
+            <div class="input-group">
+              <input
+                type="text"
+                id="secondName"
+                name="secondName"
+                placeholder="Second Name"
+                required
+              />
+            </div>
+          </div>
+
+          <!-- Row 2: Email Address -->
+          <div class="input-group">
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Email Address: XXXX@XX.com"
+              required
+            />
+          </div>
+
+          <!-- Row 3: Mobile Number -->
+          <div class="input-group">
+            <input
+              type="text"
+              id="mobile"
+              name="mobile"
+              placeholder="Mobile Number: +251XXXXXXXXXXX"
+              required
+            />
+          </div>
+
+          <!-- Row 4: Message Text Area -->
+          <div class="input-group">
+            <textarea id="message" name="message" placeholder=""></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

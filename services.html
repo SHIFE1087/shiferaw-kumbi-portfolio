@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHIFERAW KUMBI - Portfolio</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f7f9;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      .container {
+        width: 95%;
+        max-width: 1400px;
+        margin: 0 auto;
+
+        margin-top: 5rem;
+        padding: 0 0 5rem 0;
+      }
+
+      .service-header {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .service-header h1 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        color: #580f41;
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        margin-bottom: 0.5rem;
+      }
+
+      .service-header h2 {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: #333;
+        margin-top: 0;
+      }
+
+      .service-header p {
+        font-size: 1.1rem;
+        max-width: 900px;
+        margin: 1rem auto 0;
+        color: #555;
+        line-height: 1.8;
+      }
+
+      /* SERVICES GRID STYLES */
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+      }
+
+      /* Individual Card Styling */
+      .service-card {
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+        padding: 30px;
+        border-top: 6px solid transparent;
+        transition: all 0.3s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Accent Color for Hover */
+      .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        border-top-color: #580f41;
+      }
+
+      /* Card Title and Icon */
+      .card-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+      }
+
+      .card-header i {
+        font-size: 2rem;
+        color: #580f41;
+        margin-right: 15px;
+        min-width: 35px;
+      }
+
+      .card-header h3 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #333;
+        margin: 0;
+      }
+
+      /* Card Body Content */
+      .service-card > p {
+        font-size: 0.95rem;
+        color: #555;
+        flex-grow: 1;
+      }
+
+      .service-card ul {
+        list-style: none;
+        padding-left: 0;
+        margin-top: 15px;
+      }
+
+      .service-card ul li {
+        position: relative;
+        padding-left: 20px;
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+        color: #666;
+      }
+
+      /* Custom Bullet Point (Replaces default bullet) */
+      .service-card ul li:before {
+        content: "\2022";
+        color: #580f41;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+        position: absolute;
+        left: 0;
+      }
+
+      /* Specific styles for the service summary text to make it stand out */
+      .service-summary {
+        font-style: italic;
+        font-weight: 600;
+        color: #007bff;
+        margin-top: 15px;
+        border-top: 1px solid #eee;
+        padding-top: 10px;
+      }
+
+      :root {
+        --primary-color: #580f41;
+        --background-dark: #333;
+        --text-light: #f4f7f9;
+      }
+
+      /* --- Main Contact Block Styling --- */
+      .contact-block {
+        font-family: "Inter", sans-serif;
+        background-color: var(--background-dark);
+        color: var(--text-light);
+        padding: 40px 20px;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        max-width: 600px;
+        margin: 40px auto;
+        text-align: center;
+      }
+
+      .contact-block h2 {
+        font-size: 2rem;
+        color: var(--primary-color);
+        margin-bottom: 30px;
+        border-bottom: 2px solid rgba(88, 15, 65, 0.5);
+        padding-bottom: 10px;
+        font-weight: 700;
+      }
+
+      .contact-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 20px;
+
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 10px;
+        background-color: rgba(255, 255, 255, 0.05);
+        border-radius: 8px;
+        transition: background-color 0.3s ease;
+      }
+
+      .contact-item:hover {
+        background-color: rgba(88, 15, 65, 0.3);
+      }
+
+      /* --- Icon Styling --- */
+      .contact-item i {
+        color: var(--primary-color);
+        font-size: 1.25rem;
+        margin-right: 15px;
+        min-width: 25px;
+        text-align: center;
+      }
+
+      /* --- Link/Text Styling --- */
+      .contact-item a,
+      .contact-item span {
+        color: var(--text-light);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: color 0.3s ease;
+      }
+
+      .contact-item a:hover {
+        color: #ffcc00;
+      }
+
+      /* Responsive adjustments for very small screens */
+      @media (max-width: 550px) {
+        .contact-list {
+          grid-template-columns: 1fr;
+        }
+        .contact-block {
+          margin: 20px auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVIGATION BAR -->
+
+    <header class="navbar">
+      <div class="logo-container">
+        <img
+          src="asset/shifee.png"
+          class="logo-img"
+          alt="Shiferaw Kombi Logo"
+        />
+        <p class="logo">SHIFERAW KUMBI</p>
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+      <label for="menu-toggle" class="menu-icon">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </label>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="About ME .html">About Me</a></li>
+          <li><a href="portifolios.html">Portifolio</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="Contact.html">Contacts</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="container">
+      <div class="service-header">
+        <h1
+          style="
+            color: #580f41;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+          "
+        >
+          SERVICES
+        </h1>
+        <h2>What Can I Do For You?</h2>
+        <p>
+          I offer end-to-end professional services spanning engineering,
+          valuation, construction management, data analytics, and full-stack web
+          development. With 12+ years of expertise, I deliver reliable, precise,
+          and scalable solutions tailored to organizational needs.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- 1. Collateral Valuation & Risk Assessment -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-chart-line"></i>
+            <h3>Collateral Valuation & Risk Assessment</h3>
+          </div>
+          <p>
+            I provide reliable and legally compliant real estate collateral
+            valuation services for banks, developers, and private clients.
+          </p>
+          <p class="service-summary">
+            This service helps financial institutions minimize credit risk, make
+            accurate lending decisions, and ensure regulatory compliance.
+          </p>
+          <ul>
+            <li>
+              Valuation for credit facilities, asset disposal, and property
+              acquisitions.
+            </li>
+            <li>Verification of legal documents, titles, and permits.</li>
+            <li>Risk analysis and due diligence for investments.</li>
+            <li>Providing technical recommendations to lending decisions.</li>
+            <li>
+              Ensuring valuation outcomes comply with the National Bank of
+              Ethiopia (NBE) standards.
+            </li>
+          </ul>
+        </div>
+
+        <!-- 2. Building Administration & Facilities Management -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-building"></i>
+            <h3>Building Administration & Facilities Management</h3>
+          </div>
+          <p>
+            With hands-on experience from major institutions like Commercial
+            Bank of Ethiopia, I offer end-to-end building administration and
+            operational support, including:
+          </p>
+          <p class="service-summary">
+            This service ensures buildings are safe, efficient, compliant, and
+            operationally optimized.
+          </p>
+          <ul>
+            <li>
+              Ensuring design compliance with Ethiopian Building Codes and Bank
+              standards.
+            </li>
+            <li>
+              Managing building maintenance schedules & service provider
+              performance.
+            </li>
+            <li>Preparing and organizing all construction documentation.</li>
+            <li>Evaluating contractor performance and compliance.</li>
+            <li>
+              Coordinating with tenants, departments, contractors, and
+              stakeholders.
+            </li>
+            <li>
+              Ensuring quality control and operational readiness of new
+              buildings.
+            </li>
+          </ul>
+        </div>
+
+        <!-- 3. Project & Contract Management -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-tasks"></i>
+            <h3>Project & Contract Management</h3>
+          </div>
+          <p>
+            I provide a full-cycle construction project & contract management
+            services for projects of all scales. This includes:
+          </p>
+          <p class="service-summary">
+            My approach guarantees projects are delivered on time, within
+            budget, and to expected quality standards.
+          </p>
+          <ul>
+            <li>
+              Preparing project scope, specifications, schedules, and resource
+              plans.
+            </li>
+            <li>Contract negotiation and procurement management.</li>
+            <li>Monitoring progress and quality assurance.</li>
+            <li>Managing stakeholder communication & reporting.</li>
+            <li>
+              Ensuring compliance with contractual and regulatory requirements.
+            </li>
+            <li>
+              Identifying risks early and implementing mitigation actions.
+            </li>
+            <li>
+              Oversight of permit acquisition, documentation, and project
+              close-out.
+            </li>
+          </ul>
+        </div>
+
+        <!-- 4. Structural Design & Analysis -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-hard-hat"></i>
+            <h3>Structural Design & Analysis</h3>
+          </div>
+          <p>
+            As a Certified Practicing Professional Structural Engineer
+            (PPSTE/6292), and with a decade of experience, I offer structural
+            engineering services, including:
+          </p>
+          <p class="service-summary">
+            This service focuses on safety, durability, economy, and compliance.
+          </p>
+          <ul>
+            <li>
+              Structural analysis and design of RC, steel, and
+              low-rise/high-rise buildings.
+            </li>
+            <li>Earthquake resistant design using SAP/ETABS.</li>
+            <li>
+              Preparing detailed structural drawings, calculation sheets &
+              reports.
+            </li>
+            <li>
+              Review of structural drawings and construction documentation.
+            </li>
+            <li>BIM structural modeling (Revit Structure).</li>
+            <li>
+              Peer review of structural designs for compliance and
+              constructability.
+            </li>
+          </ul>
+        </div>
+
+        <!-- 5. Budgeting, Cost Estimation & Cost Control -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-calculator"></i>
+            <h3>Budgeting, Cost Estimation & Cost Control</h3>
+          </div>
+          <p>
+            I support clients by providing accurate and strategic cost and
+            management services:
+          </p>
+          <p class="service-summary">
+            This ensures projects remain financially sound and strategically
+            optimized.
+          </p>
+          <ul>
+            <li>Preparation of detailed BoQ, cost estimates & budget plans.</li>
+            <li>Construction cost control and value engineering.</li>
+            <li>Monitoring budget performance against actual progress.</li>
+            <li>
+              Advising on cost-saving alternatives and project cash flow
+              planning.
+            </li>
+            <li>Reviewing contractor claims and cost variations.</li>
+          </ul>
+        </div>
+
+        <!-- 6. Stakeholder Coordination & Compliance Management -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-handshake"></i>
+            <h3>Stakeholder Coordination & Compliance Management</h3>
+          </div>
+          <p>
+            I offer structured coordination and compliance services to ensure
+            smooth project delivery:
+          </p>
+          <p class="service-summary">
+            This service helps organizations maintain clear communication,
+            transparency, and regulatory adherence.
+          </p>
+          <ul>
+            <li>
+              Facilitating communication between clients, architects,
+              contractors, authorities & consultants.
+            </li>
+            <li>Managing workflow and expectations.</li>
+            <li>
+              Ensuring compliance with building codes, standards & contractual
+              terms.
+            </li>
+            <li>
+              Preparing professional reports and documentation for decision
+              making.
+            </li>
+          </ul>
+        </div>
+
+        <!-- 7. Data Management & Statistical Analysis -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-database"></i>
+            <h3>Data Management & Statistical Analysis</h3>
+          </div>
+          <p>
+            With specialized training in STATA (30 Hrs) and SPSS (20 Hrs), I
+            provide analytical services for research and data-driven decision
+            making. The data services include:
+          </p>
+          <p class="service-summary">
+            These services help organizations make data-driven decisions with
+            confidence.
+          </p>
+          <ul>
+            <li>Data cleaning, transformation & management.</li>
+            <li>Statistical modeling and hypothesis testing.</li>
+            <li>Descriptive and inferential analysis.</li>
+            <li>Report writing & data visualization.</li>
+            <li>
+              Statistical consultation for academic and business research
+              projects.
+            </li>
+            <li>
+              Preparing dashboards and automated reporting (Excel, SPSS, STATA).
+            </li>
+          </ul>
+        </div>
+
+        <!-- 8. Digital Drafting & BIM Modeling -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-drafting-compass"></i>
+            <h3>Digital Drafting & BIM Modeling</h3>
+          </div>
+          <p>
+            I offer drafting and BIM services for design, construction, and
+            documentation.
+          </p>
+          <p class="service-summary">
+            This service enhances project accuracy, visualization, and
+            communication.
+          </p>
+          <ul>
+            <li>BIM modeling using Revit (Architectural & Structural).</li>
+            <li>2D drafting using AutoCAD.</li>
+            <li>Preparation of complete construction drawing packages.</li>
+            <li>As-built documentation and revision updates.</li>
+            <li>Clash detection and coordination models.</li>
+          </ul>
+        </div>
+
+        <!-- 9. Training & Capacity Building -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h3>Training & Capacity Building</h3>
+          </div>
+          <p>
+            Based on my professional background and certifications, I offer
+            practical training as:
+          </p>
+          <p class="service-summary">
+            These trainings help teams develop industry-oriented, applicable
+            skills.
+          </p>
+          <ul>
+            <li>Construction project management.</li>
+            <li>Contract administration.</li>
+            <li>AutoCAD drafting.</li>
+            <li>Revit architectural & structural modeling.</li>
+            <li>Data analysis using SPSS & STATA.</li>
+            <li>Asset valuation & property risk assessment.</li>
+          </ul>
+        </div>
+
+        <!-- 10. Full Web Application Development -->
+        <div class="service-card">
+          <div class="card-header">
+            <i class="fas fa-code"></i>
+            <h3>Full Web Application Development</h3>
+          </div>
+          <p>I can deliver complete systems such as:</p>
+          <p class="service-summary">
+            My approach focuses on clean code, modular design, and
+            maintainability.
+          </p>
+          <ul>
+            <li>Portfolio Websites.</li>
+            <li>Business Websites.</li>
+            <li>Project Management Tools.</li>
+            <li>Data Dashboards (Excel, SPSS, STATA, Integrations).</li>
+            <li>HR/Employee Monitoring Systems.</li>
+            <li>Construction Management Tools.</li>
+            <li>Real Estate Valuation Portals.</li>
+            <li>Document & Asset Management Systems.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="contact-block">
+      <h2>Get In Touch</h2>
+      <ul class="contact-list">
+        <!-- Facebook -->
+        <li class="contact-item">
+          <i class="fab fa-facebook-f"></i>
+          <a href="https://www.facebook.com/share/1ByQGfmRnu/" target="_blank"
+            >Kiyu Mar Kumbi</a
+          >
+        </li>
+
+        <!-- Telegram -->
+        <li class="contact-item">
+          <i class="fab fa-telegram-plane"></i>
+          <a href="https://t.me/shifekd" target="_blank">@shifekd</a>
+        </li>
+
+        <!-- Instagram -->
+        <li class="contact-item">
+          <i class="fab fa-instagram"></i>
+          <a href="https://www.instagram.com/kiyukumbi" target="_blank"
+            >Kiyu Mar Kumbi</a
+          >
+        </li>
+
+        <!-- Email (Gmail) -->
+        <li class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:shimar2004@gmail.com">shimar2004@gmail.com</a>
+        </li>
+
+        <!-- Phone Number -->
+        <li class="contact-item">
+          <i class="fas fa-phone"></i>
+          <a href="tel:+251972965666">+251 972965666</a>
+        </li>
+
+        <!-- TikTok -->
+        <li class="contact-item">
+          <i class="fab fa-tiktok"></i>
+          <a href="https://www.tiktok.com/@kiyumarkumbi" target="_blank"
+            >@kiyumarkumbi</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer id="contacts">
+      <div class="footer-container">
+        <div class="social-links">
+          <a
+            href="https://www.facebook.com/share/1ByQGfmRnu/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook Profile"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a
+            href="https://t.me/shifekd"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Telegram Channel"
+          >
+            <i class="fab fa-telegram-plane"></i>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/shiferaw-kumbi-55a90b331/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn Profile"
+          >
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+          <a
+            href="https://www.instagram.com/kiyukumbi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram Profile"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a
+            href="mailto:shimar2004@gmail.com"
+            aria-label="Send Email to Shiferaw"
+          >
+            <i class="fas fa-envelope"></i>
+          </a>
+
+          <a href="tel:+251972965666" aria-label="Call Shiferaw Kumbie">
+            <i class="fas fa-phone"></i>
+          </a>
+
+          <a
+            href="https://www.tiktok.com/@kiyumarkumbi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok Profile"
+          >
+            <i class="fab fa-tiktok"></i>
+          </a>
+        </div>
+
+        <p style="color: #161515; margin: 1rem 0 0; font-size: 0.9rem">
+          &copy; 2025 **SHIFERAW KUMBI**. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
